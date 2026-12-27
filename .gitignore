@@ -1,0 +1,5 @@
+function.zip
+out.json
+*.zip
+__pycache__/
+.aws/
